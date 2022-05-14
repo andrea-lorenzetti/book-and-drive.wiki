@@ -8,10 +8,10 @@ Per la project idea, si rimanda alla breve introduzione al progetto presente nel
 
 ### Team members:
 
-Composta Elisa
-Lorenzetti Andrea
-Scevaroli Simone
-Zeni Luca
+Composta Elisa<br>
+Lorenzetti Andrea<br>
+Scevaroli Simone<br>
+Zeni Luca<br>
 
 ### Links
 ===========link alla repo, a apiary e a heroku==========
@@ -30,21 +30,20 @@ La strategia scelta per questo progetto è la "git feature branch workflow" in q
 
 ### Product Backlog:
 
-Di seguito il link alla Milestone #4:
+Di seguito il link alla Milestone #4:<br>
 ========link alla milestone 4=============
 
 ### Definizione di "done":
 
-Durante i primi meeting, è stato definito il concetto di "done" adottato dal team durante tutto lo sviluppo software dell'applicazione.
+È stato definito il concetto di "done" adottato dal team durante tutto lo sviluppo software dell'applicazione.
 Una feature è nello stato "done" quando:
-- Il codice è stato testato e risulta funzionante
+- Il codice è stato testato e risulta funzionante rispetto al suo scopo che è stato definito nella documentazione
 - Il codice è ben commentato affinché ogni membro del gruppo capisca in breve tempo cosa faccia una particolare funzione
 - Deve essere stato fatto il commit e il merge del codice del branch "main"
-- La documentazione su apiary è stata svolta
-- Le api rispettino le interfacce (dati in input) e la tipologia dell'output definita a priori dal team
+- La documentazione su apiary è stata svolta correttamente e le linee guida sono state rispettate
 <br>
 
 ## **Sezione Sprint #1**
 
 ### Goal:
-Il goal per questo primo sprint è quello di fare il deploy di una versione base e perfettamente funzionante dell'applicazione, contenente solo alcune delle funzionalità (quelle che il team ha definito come "prioritarie" dandogli dunque maggiore priorità nel product backlog) disponibili una volta terminato anche il secondo sprint. 
+Il goal per questo primo sprint è quello di fare il deploy di una versione base e perfettamente funzionante dell'applicazione, contenente solo alcune delle funzionalità disponibili una volta terminato anche il secondo sprint.
