@@ -4,14 +4,14 @@
 ## **Sezione introduttiva**
 
 ### Project idea:
-Per la project idea, si rimanda alla breve introduzione al progetto presente nel file di "product backlog" presente in seguito.
+Questo progetto si propone di implementare un gestionale finalizzato a digitalizzare le principali mansioni di una scuola guida. In particolare l’obiettivo è quello di rendere semplice e rapida la gestione delle prenotazioni delle guide pratiche.
 
 ### Team members:
 
-Composta Elisa<br>
-Lorenzetti Andrea<br>
-Scevaroli Simone<br>
-Zeni Luca<br>
+Composta Elisa:    &emsp;_elisacomposta_<br>
+Lorenzetti Andrea:     &emsp;_andrea-lorenzetti_<br>
+Scevaroli Simone:     &emsp;_simonescevaroli_<br>
+Zeni Luca:    &emsp;&emsp;&emsp;&emsp;_zeniil_<br>
 
 ### Links
 ===========link alla repo, a apiary e a heroku==========
