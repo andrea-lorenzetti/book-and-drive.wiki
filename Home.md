@@ -37,10 +37,10 @@ Di seguito il link alla Milestone #4:<br>
 
 È stato definito il concetto di _done_ adottato dal team durante tutto lo sviluppo software dell'applicazione.
 Una feature è nello stato _done_ quando:
-- Il codice è stato testato e risulta funzionante rispetto al suo scopo che è stato definito nella documentazione
+- Il codice è stato testato e risulta funzionante rispetto al suo scopo, definito nella documentazione di progettazione delle user stories
 - Il codice è ben commentato affinché ogni membro del gruppo capisca in breve tempo cosa faccia una particolare funzione
+- Le API utilizzate sono state documentate su APIary
 - Deve essere stato fatto il commit e il merge del codice del branch _main_
-- La documentazione su apiary è stata svolta correttamente e le linee guida sono state rispettate
 <br><br><br>
 
 ## **Sezione Sprint #1**
