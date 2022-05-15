@@ -42,10 +42,10 @@ Una feature è nello stato _done_ quando:
 - Il codice è stato testato e risulta funzionante rispetto al suo scopo, definito nella documentazione di progettazione delle user stories
 - Il codice è ben commentato affinché ogni membro del gruppo capisca in breve tempo cosa faccia una particolare funzione
 - Le API utilizzate sono state documentate su APIary
-- Deve essere stato fatto il merge del codice del branch _main_ (_deploy_)
+- Deve essere stato fatto il merge del codice nel branch _main_ (_deploy_)
 <br><br><br>
 
 ## **Sezione Sprint #1**
 
 ### Goal:
-Il goal per questo primo sprint è quello di fare il deploy di una versione base e perfettamente funzionante dell'applicazione, contenente solo alcune delle funzionalità disponibili una volta terminato anche il secondo sprint.
+Il goal per questo primo sprint è quello di fare il deploy di una versione base e perfettamente funzionante dell'applicazione, contenente solo alcune delle funzionalità disponibili una volta terminato anche il secondo sprint, scelte coerentemente rispettando il carico del 70% della capacità di lavoro del team durante lo sprint #1 e basandosi inoltre sulla priorità definita nel product backlog.
