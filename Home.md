@@ -8,10 +8,12 @@ Questo progetto si propone di implementare un gestionale finalizzato a digitaliz
 
 ### Team members:
 
-Composta Elisa:    &emsp;_elisacomposta_<br>
-Lorenzetti Andrea:     &emsp;_andrea-lorenzetti_<br>
-Scevaroli Simone:     &emsp;_simonescevaroli_<br>
-Zeni Luca:    &emsp;&emsp;&emsp;&emsp;_ZeniiL_<br>
+Cognome Nome | Matricola | Account Github |
+--- | --- | --- |
+Composta Elisa | 209077 | elisacomposta
+Lorenzetti Andrea | 209548| andrea-lorenzetti |
+Scevaroli Simone  | 209427 | simonescevaroli |
+Zeni Luca | 210554 |ZeniiL |
 
 ### Links
 ===========link alla repo, a apiary e a heroku==========
