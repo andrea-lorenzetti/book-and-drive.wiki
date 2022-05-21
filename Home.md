@@ -16,7 +16,10 @@ Scevaroli Simone  | 209427 | simonescevaroli |
 Zeni Luca | 210554 |ZeniiL |
 
 ### Links
-===========link alla repo, a apiary e a heroku==========
+
+È possibile visionare la documentazione su apiary 
+[qui](https://apibookanddrive.docs.apiary.io/#) .<br>
+
 <br><br><br>
 
 ## **Sezione generale**
