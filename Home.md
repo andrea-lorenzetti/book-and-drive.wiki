@@ -79,5 +79,11 @@ Dopo aver fatto il punto della situazione generale, si programmava il lavoro da 
 [qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit#gid=1999118864).
 
 ### Sprint retrospective
-Al termine dello sprint è stato tenuto un meeting per fare il punto della situazione.<br>
+Al termine dello sprint è stato tenuto un meeting per fare il punto della situazione, di seguito esposta.<br>
 
+Durante il primo sprint, i daily scrum meeting non sono sempre stati brevi. Ci proponiamo quindi, per il secondo sprint, di ottimizzare i tempi per rientrare nei 15 minuti che avevamo previsto.<br>
+
+Durante questo sprint abbiamo scelto di svolgere pochi task perché eravamo consapevoli di necessitare del tempo per approfondire gli argomenti, senza i quali non saremmo riusciti a portare a termine il lavoro, dal momento che nessuno di noi aveva conoscenze pregresse in merito.<br>
+Ci aspettiamo quindi, nel prossimo sprint, di essere in grado di svolgere più task e con maggiore efficienza, ora che abbiamo assimilato le conoscenze necessarie.
+
+ 
