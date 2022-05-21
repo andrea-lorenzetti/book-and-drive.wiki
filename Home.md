@@ -18,9 +18,9 @@ Zeni Luca | 210554 |ZeniiL |
 ### Links
 
 È possibile visionare la documentazione su apiary 
-[qui](https://apibookanddrive.docs.apiary.io/#) .<br>
+[qui](https://apibookanddrive.docs.apiary.io/#) .
 
-<br><br><br>
+<br><br>
 
 ## **Sezione generale**
 
