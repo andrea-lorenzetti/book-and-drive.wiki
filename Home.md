@@ -23,8 +23,9 @@ Zeni Luca | 210554 |ZeniiL |
 
 ### Organizzazione repository:
 
-Il file _index.js_ serve a connettersi al mongodb locale e a mettersi in ascolto in una porta specifica (nel nostro caso la 8080).
-Successivamente nella cartella _app_ troviamo il file _app.js_, che contiene tutti i midllewares e i file da richiamare per fare il parsing corretto con le route, i suddetti file contenenti le api che gestiscono le route e infine la cartella _models_ contenente gli "schema" di mongodb.
+Il file _index.js_ serve a connettersi al mongodb locale e a mettersi in ascolto in una porta specifica (nel nostro caso la 8080).<br>
+Successivamente nella cartella _app_ troviamo il file _app.js_, che contiene tutti i midllewares e i file da richiamare per fare il parsing corretto con le route, i suddetti file contenenti le api che gestiscono le route e infine la cartella _models_ contenente gli "schema" di mongodb.<br>
+La cartella _static_ contiene i file necessari alla realizzazione della UI.<br>
 
 ### Strategia di branching:
 
@@ -32,8 +33,10 @@ La strategia scelta per questo progetto è la "git feature branch workflow" in q
 
 ### Product Backlog:
 
-Di seguito il link alla Milestone #4:<br>
-========link alla milestone 4=============
+È possibile visionare il backlog 
+[qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit#gid=0)
+.
+<br>
 
 ### Definizione di _done_:
 
@@ -42,10 +45,12 @@ Una feature è nello stato _done_ quando:
 - Il codice è stato testato e risulta funzionante rispetto al suo scopo, definito nella documentazione di progettazione delle user stories
 - Il codice è ben commentato affinché ogni membro del gruppo capisca in breve tempo cosa faccia una particolare funzione
 - Le API utilizzate sono state documentate su APIary
-- Deve essere stato fatto il merge del codice nel branch _main_ (_deploy_)
+- Deve essere stato fatto il merge del codice nel branch _main_ 
 <br><br><br>
 
 ## **Sezione Sprint #1**
 
 ### Goal:
-Il goal per questo primo sprint è quello di fare il deploy di una versione base e perfettamente funzionante dell'applicazione, contenente solo alcune delle funzionalità disponibili una volta terminato anche il secondo sprint, scelte coerentemente rispettando il carico del 70% della capacità di lavoro del team durante lo sprint #1 e basandosi inoltre sulla priorità definita nel product backlog.
+Il goal per questo primo sprint è quello di sviluppare e documentare le API e le relative UI per alcune delle funzionalità tra quelle che saranno disponibili al termine del secondo sprint.
+Queste sono state scelte coerentemente rispettando il carico del 70% della capacità di lavoro del team durante lo sprint #1 e basandosi inoltre sulla priorità definita nel product backlog.
+
