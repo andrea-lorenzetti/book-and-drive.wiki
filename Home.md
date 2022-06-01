@@ -15,10 +15,13 @@ Lorenzetti Andrea | 209548| andrea-lorenzetti |
 Scevaroli Simone  | 209427 | simonescevaroli |
 Zeni Luca | 210554 |ZeniiL |
 
-### Links
+### Link utili
 
-È possibile visionare la documentazione su apiary 
-[qui](https://apibookanddrive.docs.apiary.io/#) .
+Documentazione apiary [qui](https://apibookanddrive.docs.apiary.io/#).<br>
+Product backlog [qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit#gid=0).<br>
+Test cases [qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit#gid=1999118864).<br>
+Backlog sprint 1 [qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit#gid=86999967).<br>
+Backlog sprint 2 [qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit#gid=86999967).<br>
 
 <br><br>
 
