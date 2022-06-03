@@ -1,5 +1,4 @@
 # **Welcome to the book-and-drive wiki!**
-<br>
 
 ## **Sezione introduttiva**
 
@@ -30,7 +29,7 @@ Backlog sprint 2 [qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02
 ### Organizzazione repository:
 
 Il file _index.js_ serve a connettersi al mongodb locale e a mettersi in ascolto in una porta specifica (nel nostro caso la 8080).<br>
-Successivamente nella cartella _app_ troviamo il file _app.js_, che contiene tutti i midllewares e i file da richiamare per fare il parsing corretto con le route, i suddetti file contenenti le api che gestiscono le route e infine la cartella _models_ contenente gli "schema" di mongodb.<br>
+Successivamente nella cartella _app_ troviamo il file _app.js_, che contiene tutti i midllewares e i file da richiamare per fare il parsing corretto con le route, i suddetti file contenenti le api che gestiscono le route, i file di test e infine la cartella _models_ contenente gli "schema" di mongodb.<br>
 La cartella _static_ contiene i file necessari alla realizzazione della UI.<br>
 
 ### Strategia di branching:
