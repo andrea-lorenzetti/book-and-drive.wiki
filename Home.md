@@ -134,7 +134,15 @@ Come ci si era prefissati al termine del primo sprint, i meeting sono calati nel
 Inoltre il tempo impiegato per svolgere le varie task è diminuito grazie alle competenze acquisite nel primo sprint, come era stato preventivato. Anche il numero di task svolte è aumentato, svolgendo molto più lavoro nello stesso lasso di tempo.
 <br><br><br>
 
+## **Sezione Finale**
+
+### Diagramma infrastrutturale del deploy
+
 ### CI/CD
-Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.
+Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.<br>
+
+## Stack tecnologico utilizzato
+
+## Conclusioni
 
  
