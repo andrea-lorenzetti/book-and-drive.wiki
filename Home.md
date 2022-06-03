@@ -151,7 +151,7 @@ NodeJS in particolare è stato utilizzato, in fase di produzione dell'applicazio
 2. Body-parser: per gestire il corpo delle richieste HTTP Post
 3. Cors: per gestire richieste di domini differenti
 4. Jsonwebtoken: per gestire la generazione e la validazione dei token utilizzati in fase di autenticazione e utilizzo delle API
-5. Mongoose: per interagire con il database Mongodb in cloud oppure in locale
+5. Mongoose: per interagire con il database MongoDB in cloud oppure in locale
 6. Dotenv: per gestire le variabili di ambiente dell'applicazione
 
 
