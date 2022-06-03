@@ -99,7 +99,7 @@ Il goal per questo secondo ed ultimo sprint è quello di sviluppare e documentar
 
 ### Sprint backlog:
 È possibile vedere lo sprint backlog 
-[qui](https://www.google.it).<br>
+[qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit#gid=86999967).<br>
 
 ### Sprint planning
 All'inizio dello sprint, così come per il primo sprint, il team si è riunito per pianificare il lavoro delle due settimane successive.<br>
