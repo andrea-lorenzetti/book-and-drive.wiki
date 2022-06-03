@@ -155,9 +155,10 @@ NodeJS in particolare è stato utilizzato, in fase di produzione dell'applicazio
 5. Mongoose: per interagire con il database Mongodb in cloud oppure in locale
 6. Dotenv: per gestire le variabili di ambiente dell'applicazione
 <br>  
-In fase di sviluppo invece ai framework precedenti sono da aggiungere i seguenti framework:<br>
+In fase di sviluppo invece, ai framework precedenti, sono da aggiungere i seguenti framework di NodeJS:<br>
 1. Jest: per la gestione dei test
 2. Supertest: per testare le API
+<br>
 ## Conclusioni
 
  
