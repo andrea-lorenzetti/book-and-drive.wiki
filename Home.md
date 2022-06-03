@@ -139,10 +139,25 @@ Inoltre il tempo impiegato per svolgere le varie task è diminuito grazie alle c
 ### Diagramma infrastrutturale del deploy
 
 ### CI/CD
-Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.<br>
+Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare il nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.<br>
 
 ## Stack tecnologico utilizzato
+I linguaggi di programmazione utilizzati per sviluppare il nostro progetto sono stati:<br>
+- HTML
+- Javascript
+- NodeJS
 
+NodeJS in particolare è stato utilizzato, in fase di produzione dell'applicazione, con i seguenti framework:
+1. Express: per gestire richieste http
+2. Body-parser: per gestire il corpo delle richieste HTTP Post
+3. Cors: per gestire richieste di domini differenti
+4. Jsonwebtoken: per gestire la generazione e la validazione dei token utilizzati in fase di autenticazione e utilizzo delle API
+5. Mongoose: per interagire con il database Mongodb in cloud oppure in locale
+6. Dotenv: per gestire le variabili di ambiente dell'applicazione
+<br>  
+In fase di sviluppo invece ai framework precedenti sono da aggiungere i seguenti framework:<br>
+1. Jest: per la gestione dei test
+2. Supertest: per testare le API
 ## Conclusioni
 
  
