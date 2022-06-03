@@ -154,7 +154,8 @@ NodeJS in particolare è stato utilizzato, in fase di produzione dell'applicazio
 4. Jsonwebtoken: per gestire la generazione e la validazione dei token utilizzati in fase di autenticazione e utilizzo delle API
 5. Mongoose: per interagire con il database Mongodb in cloud oppure in locale
 6. Dotenv: per gestire le variabili di ambiente dell'applicazione
-<br>  
+
+
 In fase di sviluppo invece, ai framework precedenti, sono da aggiungere i seguenti framework di NodeJS:
 1. Jest: per la gestione dei test 
 2. Supertest: per testare le API
