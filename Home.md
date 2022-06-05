@@ -17,10 +17,10 @@ Zeni Luca | 210554 |ZeniiL |
 ### Link utili
 
 Documentazione apiary [qui](https://apibookanddrive.docs.apiary.io/#).<br>
-Product backlog [qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit#gid=0).<br>
-Test cases [qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit#gid=1999118864).<br>
-Backlog sprint 1 [qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit#gid=86999967).<br>
-Backlog sprint 2 [qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit#gid=86999967).<br>
+Product backlog [qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit?usp=sharing).<br>
+Test cases [qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit?usp=sharing).<br>
+Backlog sprint 1 [qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit?usp=sharing).<br>
+Backlog sprint 2 [qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit?usp=sharing).<br>
 
 <br><br>
 
@@ -39,7 +39,7 @@ La strategia scelta per questo progetto è la "git feature branch workflow" in q
 ### Product Backlog:
 
 È possibile visionare il backlog 
-[qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit#gid=0) .<br>
+[qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit?usp=sharing) .<br>
 
 ### Definizione di _done_:
 
@@ -60,7 +60,7 @@ Queste sono state scelte coerentemente rispettando la capacità di lavoro del te
 
 ### Sprint backlog:
 È possibile vedere lo sprint backlog 
-[qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit#gid=86999967).<br>
+[qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit?usp=sharing).<br>
 
 ### Sprint planning
 All'inizio dello sprint il team si è riunito per pianificare il lavoro delle settimane successive.<br>
@@ -81,7 +81,7 @@ Dopo aver fatto il punto della situazione generale, si programmava il lavoro da 
 
 ### Test cases 
 È possibile vedere la descrizione dei test cases 
-[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit#gid=1999118864).
+[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit?usp=sharing).
 
 ### Sprint retrospective
 Al termine dello sprint è stato tenuto un meeting per fare il punto della situazione, di seguito esposta.<br>
@@ -99,7 +99,7 @@ Il goal per questo secondo ed ultimo sprint è quello di sviluppare e documentar
 
 ### Sprint backlog:
 È possibile vedere lo sprint backlog 
-[qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit#gid=86999967).<br>
+[qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit?usp=sharing).<br>
 
 ### Sprint planning
 All'inizio dello sprint, così come per il primo sprint, il team si è riunito per pianificare il lavoro delle due settimane successive.<br>
@@ -122,7 +122,7 @@ Così come era stato menzionato nella sezione di Sprint planning, la priorità d
 
 ### Test cases 
 È possibile vedere la descrizione dei test cases 
-[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit#gid=1999118864).<br>
+[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit?usp=sharing).<br>
 Durante una riunione con tutti i membri del team, si è pensato di fare i test solo sulle funzionalità di maggior rilevanza, tralasciando quelle più banali (come la sezione help).
 
 ### Sprint retrospective
