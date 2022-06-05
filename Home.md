@@ -137,14 +137,13 @@ Inoltre il tempo impiegato per svolgere le varie task è diminuito grazie alle c
 
 ### Diagramma infrastrutturale del deploy
 
-
-![SystemArchitecture](https://user-images.githubusercontent.com/98694899/172040695-26ba3142-a636-4183-b133-a5842d7ef154.png)
+![SystemArchitecture](https://user-images.githubusercontent.com/99673279/172041913-6986fe4f-2852-45fc-8cf4-95b97857751e.png)
 <br>
 
-Il deploy e la struttura dell applicazione è stata organizzata in questo modo:
-1. Lato Client: abbiamo un iterazione tra il browser del cliente e il server che sacambiandosi messaggi forniscono le informazione nescessarie alle 2 parti.
-2. Lato server: abbiamo il backend e il frontend (all'interno della cartella "static") della nostra applicazione rilasciata al pubblico sulla piattaforma, di hosting in cloud, Heroku. 
-3. La terza parte della webApplication è la parte di storage permanente dei dati. Questo ruolo è vestito dal servizio Mongodb di Atlas. Il database e il backend, pur risiedendo il zone diverse del Cloud, vengono considerati comunque come facenti parte del lato server. 
+Il deploy e la struttura dell'applicazione è stata organizzata in questo modo:
+1. A sinistra nell'immagine (lato client) abbiamo il browser del cliente che utilizza le parti di frontend fornite dal server. Il Browser permette l'invio delle informazioni necessarie per l'utilizzo dei servizi offerti.
+2. Centralmente nell'immagine (alto server) abbiamo il backend e il frontend (all'interno della cartella "static") della nostra applicazione rilasciata al pubblico sulla piattaforma, di hosting in cloud, Heroku. Il frontend è composto da pagine statiche e da script di javascript che vengono inviati al Browser del client se richiesti. Il backend contiene la gestione delle richieste e delle risposte HTTP, la parte di gestione del Database e le API, che sincronizzano tutti questi sistemi utilizzati.  
+3. La terza parte della webApplication è la parte di storage permanente dei dati. Questo ruolo è vestito dal servizio Mongodb in Cloud di Atlas. Il database e il backend, pur risiedendo il zone diverse del Cloud, vengono considerati comunque come facenti parte del lato server. 
 
 ### CI/CD
 Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare il nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.<br>
