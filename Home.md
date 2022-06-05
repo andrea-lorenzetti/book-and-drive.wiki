@@ -163,4 +163,7 @@ In fase di sviluppo invece, ai framework precedenti, sono da aggiungere i seguen
 
 ## Conclusioni
 
+![SystemArchitecture](https://user-images.githubusercontent.com/98694899/172040695-26ba3142-a636-4183-b133-a5842d7ef154.png)
+
+
  
