@@ -22,6 +22,7 @@ Test cases [qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu
 Backlog sprint 1 [qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit?usp=sharing).<br>
 Backlog sprint 2 [qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit?usp=sharing).<br>
 
+_Nota_: una copia dei documenti sopra riportati si trova in coda a questo documento.
 <br><br>
 
 ## **Sezione generale**
