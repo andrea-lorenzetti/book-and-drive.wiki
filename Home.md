@@ -137,6 +137,15 @@ Inoltre il tempo impiegato per svolgere le varie task è diminuito grazie alle c
 
 ### Diagramma infrastrutturale del deploy
 
+
+![SystemArchitecture](https://user-images.githubusercontent.com/98694899/172040695-26ba3142-a636-4183-b133-a5842d7ef154.png)
+<br>
+
+Il deploy e la struttura dell applicazione è stata organizzata in questo modo:
+1. Lato Client: abbiamo un iterazione tra il browser del cliente e il server che sacambiandosi messaggi forniscono le informazione nescessarie alle 2 parti 
+2. Lato server: abbiamo il backend e il frontend (all'interno della cartella "static") della nostra applicazione rilasciata al pubblico sulla piattaforma, di hosting in cloud, Heroku. 
+3. La terza parte della webApplication è la parte di storage permanente dei dati. Questo ruolo è vestito dal servizio Mongodb di Atlas. Il database e il backend, pur risiedendo il zone diverse del Cloud, vengono considerati comunque come facenti parte del lato server. 
+
 ### CI/CD
 Per quanto riguarda la CI, ci siamo preoccupati di mantere sempre aggiornata la nostra Web Application con codice testato e funzionante. In particolare, grazie al servizio Git-Actions fornito da Github, abbiamo indicato che il deploy di nuovo codice su Heroku della nostra applicazione deve prima passare i test gestiti attraverso il framework "jest". Git-Actions si occupa di testare il nuovo codice inserito nel branch "MAIN" e per farlo si avvale di un database di testing diverso dal database su cui vengono fatte le effettive operazioni degli utilizzatori della nostra applicazione.<br>
 
@@ -163,7 +172,8 @@ In fase di sviluppo invece, ai framework precedenti, sono da aggiungere i seguen
 
 ## Conclusioni
 
-![SystemArchitecture](https://user-images.githubusercontent.com/98694899/172040695-26ba3142-a636-4183-b133-a5842d7ef154.png)
-
+Durante lo sviluppo dell’intero progetto, la prova sul campo di molte tecniche ha permesso di assimilarle meglio e di poter capire a pieno il vantaggio che esse portano. Il modello Scrum è stato a nostro avviso essenziale per la corretta riuscita del progetto, in quanto crediamo che la comunicazione e la collaborazione fra i membri del team sia di vitale importanza, tanto quanto la comunicazione con il customer finale. Ogni membro del team ha inoltre appreso ogni parte che compone lo sviluppo di un software, partendo dalla definizione del design, all’implementazione del backend, del frontend fino al deploy, permettendo anche di scoprire la parte che più preferiscono e su cui dedicheranno uno studio futuro più approfondito. 
+L’applicazione da noi sviluppata si è rivelata al di sopra delle aspettative considerando che le conoscenze di partenza dei linguaggi di programmazione utilizzati era pressochè pari a zero. L'impegno nel tempo che avevamo a disposizione e la costanza ci hanno permetti di completarla per tempo, con professionalità e con completezza, raggiungendo il compimento di ogni obbiettivo prefissato nei documenti "Backlog" redatti e nei quotidiani meeting tenuti.
+Questa esperienza ci ha permesso di avere una panoramica generale di come lo sviluppo di un software viene organizzato e ha consentito a ciascuno di noi di vivere in prima persona ogni fase di questa progettazione, rendendoci consapevoli e facendoci assaporare quelle che potrebbero essere le attività quotidiane di un team di sviluppatori.
 
  
