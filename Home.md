@@ -176,6 +176,8 @@ Durante lo sviluppo dell’intero progetto, la prova sul campo di molte tecniche
 L’applicazione da noi sviluppata si è rivelata al di sopra delle nostre aspettative, considerando che le conoscenze di partenza dei linguaggi di programmazione utilizzati era pressoché nulla. L'impegno nel tempo che avevamo a disposizione e la costanza ci hanno permesso di completarla per tempo, con professionalità e con completezza, raggiungendo il compimento di ogni obbiettivo prefissato nei documenti "Backlog" redatti e nei quotidiani meeting tenuti.
 Questa esperienza ci ha permesso di avere una panoramica generale di come lo sviluppo di un software viene organizzato e ha consentito a ciascuno di noi di vivere in prima persona ogni fase di questa progettazione, rendendoci consapevoli e facendoci assaporare quelle che potrebbero essere le attività quotidiane di un team di sviluppatori.
 
+<br><br>
+
 ## Note di utilizzo
 Riportiamo nel seguito le credenziali di alcuni utenti già esistenti nel database, in modo da semplificare la prova di utilizzo dell'applicazione.<br>
 _Nota_: l'account della segreteria è definito di default dall'applicazione, invece istruttori e studenti possono essere facilmente registrati.<br>
