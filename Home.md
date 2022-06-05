@@ -142,7 +142,7 @@ Inoltre il tempo impiegato per svolgere le varie task è diminuito grazie alle c
 <br>
 
 Il deploy e la struttura dell applicazione è stata organizzata in questo modo:
-1. Lato Client: abbiamo un iterazione tra il browser del cliente e il server che sacambiandosi messaggi forniscono le informazione nescessarie alle 2 parti 
+1. Lato Client: abbiamo un iterazione tra il browser del cliente e il server che sacambiandosi messaggi forniscono le informazione nescessarie alle 2 parti.
 2. Lato server: abbiamo il backend e il frontend (all'interno della cartella "static") della nostra applicazione rilasciata al pubblico sulla piattaforma, di hosting in cloud, Heroku. 
 3. La terza parte della webApplication è la parte di storage permanente dei dati. Questo ruolo è vestito dal servizio Mongodb di Atlas. Il database e il backend, pur risiedendo il zone diverse del Cloud, vengono considerati comunque come facenti parte del lato server. 
 
